@@ -1,0 +1,21 @@
+# Build artifacts
+build/
+*.o
+*.exe
+*.dll
+*.so
+*.dylib
+*.out
+
+# IDE settings
+.vscode/
+.idea/
+*.swp
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs and temp
+*.log
+tmp/
